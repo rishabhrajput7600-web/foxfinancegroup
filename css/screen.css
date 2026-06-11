@@ -1,0 +1,2233 @@
+@media only screen and (max-width:1900px) {
+    .wrapper {
+        width: 80%
+    }
+    .punchline .text1 {
+        font-size: 60px;
+    }
+    .lets-get-started a {
+        padding: 15px 40px;
+    }
+    .punchline .text2 {
+        font-size: 48px;
+    }
+    .what-our-client-say .client {
+        width: 90%
+    }
+    .five-simple-steps:before {
+        background-size: 90%;
+    }
+    .pointers li h6 {
+        font-size: 18px;
+    }
+    .pointers li p {
+        font-size: 16px;
+    }
+    .box-group li .box .content-inner .text-box .description {
+        font-size: 16px;
+    }
+    .select-loan {
+        margin-top: 30px;
+    }
+    .what-our-client-say .client .des {
+        font-size: 16px;
+    }
+    .left-heading h3 {
+        margin-bottom: 0;
+    }
+    .right-logos {
+        margin-top: 35px;
+    }
+    .call_new_desktoip {
+        font-size: 14px;
+    }
+    .select-loan {
+        margin-top: 0;
+    }
+    .consider .owl-stage-outer {
+        margin: 0 15px;
+    }
+}
+
+@media only screen and (max-width:1799px) {}
+
+@media only screen and (max-width:1680px) {
+    .wrapper {
+        width: 83%
+    }
+    .form {
+        width: 400px;
+        top: 50px
+    }
+    .form h3 {
+        font-size: 25px;
+    }
+    .block,
+    .block input,
+    .block select {
+        height: 45px;
+    }
+    .block input,
+    .block select {
+        font-size: 14px;
+    }
+    .box-group li .box,
+    .box-group li .box .box-content,
+    .box-group li .box .content-inner {
+        height: 300px;
+    }
+    .overlay img {
+        height: 100%;
+    }
+    /* .banner-section {
+        height: 490px;
+    } */
+    .apply-now-button {
+        padding-left: 15%;
+    }
+    .five-simple-steps .apply-now-button a {
+        margin-left: 0;
+    }
+    .punchline .text1 {
+        font-size: 45px;
+    }
+    .punchline .text2 {
+        font-size: 41px;
+    }
+    .five-simple-steps:before {
+        background-size: 70%;
+    }
+    .whyChooseMain:after {
+        background-size: 50%;
+        background-position: right bottom;
+    }
+    .punchline .text2 {
+        line-height: 1.1;
+    }
+    .live-chat {
+        right: 10px;
+        bottom: 30px;
+        max-width: 80px;
+    }
+    .live-chat img {
+        width: 100%;
+        height: auto;
+    }
+    .right-logos {
+        margin-top: 50px;
+    }
+    .left-heading {
+        width: 450px
+    }
+    .right-logos {
+        width: calc(100% - 500px)
+    }
+    .australia-finance-specialist h3,
+    .calculate-left h3,
+    .what-to-consider h3,
+    .what-our-client-say h3,
+    .five-simple-steps .to-getting-your-loan h3,
+    .whyChooseMain h2,
+    .left-heading h3,
+    .whyChooseMain .boxx h3,
+    .sec-heading {
+        font-size: 36px;
+    }
+    .sec-business p {
+        font-size: 16px;
+        line-height: 26px;
+    }
+    .sec-business p:not(:last-of-type) {
+        margin-bottom: 25px;
+    }
+    .business-list-type li {
+        font-size: 16px;
+        line-height: 28px;
+        padding-left: 61px;
+    }
+    .sec-why {
+        padding: 90px 0 70px 0;
+    }
+    .sec-business {
+        padding: 70px 0;
+    }
+    .business-list-type li:not(:last-child) {
+        padding-bottom: 28px;
+    }
+    .why-wrap {
+        max-width: 800px;
+    }
+    .why-wrap .sec-heading {
+        padding-bottom: 22px;
+    }
+    .why-wrap-list p {
+        font-size: 16px;
+    }
+    .why-choose-img {
+        max-width: 500px;
+    }
+    .why-choose-img img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+    }
+    .why-wrap-list:not(:last-child) {
+        padding-bottom: 60px;
+    }
+    ul.tabs li {
+        font-size: 18px;
+        padding: 22px 0;
+    }
+    ul.tabs li.current {
+        font-size: 22px;
+    }
+    .tab-content p {
+        font-size: 16px;
+        line-height: 26px;
+    }
+    .tab-content-title {
+        font-size: 22px;
+        padding-bottom: 30px;
+    }
+    .tab-content p:not(:last-of-type) {
+        margin-bottom: 20px;
+    }
+    .btn-more,
+    .sec-help .btn-more {
+        padding: 10px 40px;
+        font-size: 18px;
+    }
+    .tab-content .btn-more {
+        margin-top: 30px;
+        font-size: 18px;
+    }
+    .sec-business-finance {
+        padding: 50px 0;
+    }
+    .sec-business-finance .sec-heading {
+        padding-bottom: 65px;
+    }
+    .tab-content-img {
+        padding-bottom: 10px;
+        max-width: 80px;
+    }
+    .tab-content {
+        padding: 0 0 0 150px;
+    }
+    .help-block p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    .help-block-title {
+        font-size: 18px;
+        line-height: 30px;
+    }
+    .help-row {
+        gap: 60px;
+    }
+    .sec-help .sec-heading {
+        padding-bottom: 80px;
+    }
+    .sec-help {
+        padding: 70px 0;
+    }
+    .sec-help {
+        padding: 50px 0;
+    }
+    .label {
+        font-size: 17px;
+        padding: 18px 0;
+        line-height: 30px;
+    }
+    .content {
+        font-size: 16px;
+        line-height: 26px;
+    }
+    .label::before,
+    .box.active .label::before {
+        width: 26px;
+        height: 26px;
+        background-size: 100%;
+    }
+    .sec-accordian {
+        padding: 70px 0;
+    }
+    .business-list-type li::before {
+        width: 33px;
+        height: 33px;
+        background-size: 100%;
+    }
+    .five-simple-steps:before {
+        top: 76px;
+        background-position: left top;
+    }
+    .inner-content {
+        height: 300px;
+        transform: scale(0.9, 0.9);
+    }
+}
+
+@media only screen and (max-width:1600px) {
+    .sec-why {
+        padding: 70px 0 70px 0;
+    }
+}
+
+@media only screen and (max-width:1500px) {
+    .wrapper {
+        width: 90%
+    }
+    .consider .owl-stage-outer {
+        margin: 0 6px;
+    }
+    /* .banner-section {
+        height: 568px;
+    } */
+    .punchline {
+        top: 200px
+    }
+    .form {
+        top: 100px
+    }
+    .punchline .text1 {
+        font-size: 55px;
+    }
+    .australia-finance-specialist {
+        margin: 50px 0;
+        margin-top: 80px;
+        margin-bottom: 64px;
+    }
+    .select-loan {
+        margin-top: 0;
+    }
+    .what-to-consider {
+        margin: 100px 0;
+    }
+    .what-our-client-say .client {
+        width: 100%
+    }
+    .five-simple-steps:before {
+        background-position: left bottom;
+        background-size: 80%;
+    }
+    .whyChooseMain li h3 {
+        font-size: 38px;
+    }
+}
+
+@media only screen and (max-width:1439px) {
+    .what-our-client-say h3 {
+        margin-bottom: 90px !important;
+    }
+    .slide-group .client .bold {
+        font-size: 18px;
+    }
+    .what-our-client-say .client .des {
+        font-size: 14px;
+    }
+    .five-simple-steps:before {
+        background-position: left bottom;
+        background-size: 78%;
+        top: 145px;
+        left: -64px;
+    }
+    .apply-now-button {
+        padding-left: 10%;
+    }
+    .margin-none {
+        padding-top: 0;
+    }
+    .margin-none h3 {
+        font-size: 25px;
+    }
+    .we-take-section-about {
+        margin: 50px 0px;
+    }
+    .sec-confidentiality .consider .owl-item.active.center,
+    .sec-confidentiality .consider .owl-item.active.center .item {
+        height: 450px;
+    }
+    .we-take-section-about .we-take-item-img {
+        bottom: 0;
+    }
+}
+
+@media only screen and (max-width:1366px) {
+    .consider .owl-item.center .item .slider-content p {
+        font-size: 16px;
+    }
+    .consider .owl-item .item .slider-content p {
+        font-size: 15px;
+    }
+    .consider .owl-item .item .slider-content h5 {
+        font-size: 19px;
+    }
+    .consider .owl-item.center .item .slider-content h5 {
+        font-size: 19px;
+    }
+    .pointers li {
+        height: 170px;
+    }
+    .five-simple-steps::before {
+        width: 625px;
+        height: 635px;
+    }
+    .pointers li {
+        background: url(../images/arrow_new.png) no-repeat left top;
+        padding-left: 45px;
+    }
+    .pointers li .settle {
+        width: 50px;
+        height: 50px;
+        top: -70px;
+    }
+    .pointers li .settle img {
+        width: 100%;
+    }
+    .pointers li .contract {
+        width: 50px;
+        height: 50px;
+        top: -70px;
+    }
+    .pointers li .contract img {
+        width: 100%;
+    }
+    .pointers li .apply {
+        width: 50px;
+        height: 50px;
+        top: -70px;
+    }
+    .pointers li .apply img {
+        width: 100%;
+    }
+    .pointers li .documents {
+        width: 50px;
+        height: 50px;
+        top: -70px;
+    }
+    .pointers li .documents img {
+        width: 100%;
+    }
+    .pointers li .approved {
+        width: 50px;
+        height: 50px;
+        top: -70px;
+    }
+    .pointers li .approved img {
+        width: 100%;
+    }
+    .pointers li h6 {
+        font-size: 15px;
+    }
+    .pointers li p {
+        font-size: 14px;
+    }
+    .pointers li h6 {
+        margin-bottom: 15px;
+    }
+    .apply-now-button a {
+        padding: 13px 55px;
+        font-size: 16px;
+    }
+    .apply-now-button {
+        padding-left: 5%;
+    }
+    .whyChooseMain .boxx img {
+        width: 65px !important;
+    }
+    .whyChooseMain .boxx p {
+        float: left;
+        font-size: 15px;
+    }
+    .whyChooseMain .boxx h3,
+    .sec-heading {
+        font-size: 30px;
+    }
+    .whyChooseMain .boxx img {
+        width: 70px !important;
+    }
+    .five-simple-steps {
+        padding: 50px 0 90px 0;
+    }
+    .five-simple-steps:before {
+        left: 0px;
+    }
+    .five-simple-steps::before {
+        width: 550px;
+        height: 635px;
+    }
+    .five-simple-steps .wrapper .to-getting-your-loan h3 {
+        margin-bottom: 26px;
+    }
+    .five-simple-steps::before {
+        top: 73px;
+    }
+    .whyChooseMain:after {
+        background-size: 36%;
+        background-position: right bottom;
+    }
+
+    .succes_leader .business-list {
+        margin-top: 20px;
+    }
+    
+}
+
+@media only screen and (max-width:1279px) {
+    .australia-finance-specialist {
+        margin-bottom: 75px;
+    }
+    .australia-mrg {
+        margin-top: 50px;
+    }
+}
+
+@media only screen and (max-width:1300px) {
+    .wrapper {
+        width: 90%
+    }
+    .calculate {
+        padding: 50px;
+    }
+    .sec-why {
+        padding: 90px 0 70px 30px;
+    }
+    .we-understant {
+        padding: 90px 0 0px 30px;
+    }
+    .add_commercial_loans {
+        padding-left: 0;
+        padding-bottom: 0;
+    }
+    .add_commercial_loans .we-understant {
+        padding: 0;
+    }
+    .add_commercial_loans .btn-sec-clav {
+        max-width: 300px;
+    }
+    .add_sec_cost {
+        padding-left: 0;
+    }
+    .add_sec_cost .we-understant {
+        padding: 0;
+    }
+    .sec-ccl {
+        padding-left: 0;
+    }
+    /* .why-wrap {
+        max-width: 700px;
+    } */
+    .why-choose-img {
+        max-width: 400px;
+    }
+    .australia-finance-specialist h3,
+    .calculate-left h3,
+    .what-to-consider h3,
+    .what-our-client-say h3,
+    .five-simple-steps .to-getting-your-loan h3,
+    .whyChooseMain h2,
+    .left-heading h3,
+    .whyChooseMain .boxx h3,
+    .sec-heading {
+        font-size: 30px;
+    }
+    /* .why-wrap-list p {
+        font-size: 14px;
+        line-height: 26px;
+    } */
+    .calculate {
+        padding: 100px 30px;
+    }
+    .select-loan {
+        margin-top: 0;
+    }
+    .calculate:before {
+        bottom: -95px;
+        left: -61px;
+    }
+    .whyChooseMain .boxx h3 {
+        font-size: 25px;
+        letter-spacing: 0;
+    }
+    .whyChooseMain .boxx .button a {
+        font-size: 13px;
+        border-radius: 50px;
+        margin-top: 5px;
+    }
+    .whyChooseMain .boxx .button a span {
+        width: 18px;
+        height: 11px;
+        right: 8px;
+        top: 11px;
+        background-size: contain;
+    }
+    .whyChooseMain .boxx .button a {
+        padding: 7px 35px 7px 25px;
+    }
+    .whyChooseMain .boxx .button a:hover span {
+        right: 10px;
+    }
+    .whyChooseMain {
+        padding: 60px 0 85px 0;
+    }
+    .left-heading {
+        width: 30%;
+    }
+    .some-of-our-partners .left-heading h3 {
+        font-size: 22px;
+    }
+    .btn-more,
+    .sec-help .btn-more {
+        padding: 9px 50px;
+        font-size: 18px;
+    }
+    .left-heading h3::after {
+        height: 125px;
+        background-color: #ccc;
+    }
+    .right-logos {
+        width: calc(100% - 31%);
+    }
+    .right-logos {
+        margin-top: 0px;
+    }
+    .left-heading h3:after {
+        height: 70px;
+    }
+    .footerTabs li a {
+        font-size: 16px;
+    }
+    .footerLinks ul li a {
+        font-size: 16px;
+    }
+    .footerLeft .footerLogo img {
+        margin-right: 30px;
+    }
+    .footerLeft p {
+        font-size: 16px;
+    }
+    .footerLeft p img {
+        width: 50px;
+    }
+    .footerTxt {
+        font-size: 16px;
+    }
+    .copyrightSec p {
+        font-size: 16px;
+    }
+    .copyrightSec .socialLinks ul li {
+        margin-left: 10px;
+        width: 20px;
+    }
+    .copyrightSec .socialLinks ul li img {
+        width: 100%;
+    }
+    .calculate {
+        padding: 70px 30px 70px 30px;
+    }
+    .calculate:before {
+        bottom: -58px;
+    }
+    .what-to-consider {
+        margin: 70px 0 100px 0px;
+    }
+    .what-to-consider h3 {
+        margin-bottom: 50px;
+    }
+    .whyChooseMain {
+        padding: 42px 0 58px 0;
+    }
+
+    .leader_page_mrg{padding-top: 0;}
+}
+
+@media only screen and (max-width:1199px) {}
+
+@media only screen and (max-width:1100px) {
+    .apply-now a {
+        padding: 0 20px;
+    }
+    /* .banner-section {
+        height: 430px;
+    } */
+    .australia-finance-specialist h3,
+    .calculate-left h3,
+    .what-to-consider h3,
+    .what-our-client-say h3,
+    .five-simple-steps .to-getting-your-loan h3,
+    .whyChooseMain h2,
+    .left-heading h3,
+    .whyChooseMain .boxx h3,
+    .sec-heading {
+        font-size: 22px;
+    }
+    .pointers li {
+        height: 230px;
+    }
+    .sec-accordian .label {
+        font-size: 15px;
+    }
+    .sec-accordian .content {
+        font-size: 14px;
+    }
+    .australia-finance-specialist h3,
+    .calculate-left h3,
+    .what-to-consider h3,
+    .what-our-client-say h3,
+    .five-simple-steps .to-getting-your-loan h3,
+    .whyChooseMain h2,
+    .left-heading h3 {
+        font-size: 30px;
+    }
+    .sec-why {
+        padding: 50px 0 50px 30px;
+    }
+    .punchline {
+        top: 120px
+    }
+    .punchline .text1 {
+        font-size: 35px;
+    }
+    .punchline .text2 {
+        font-size: 30px;
+    }
+    .right-section .call a {
+        font-size: 18px;
+    }
+    .punchline .text2 {
+        margin-top: 0;
+    }
+    .form h3 {
+        margin-bottom: 10px;
+    }
+    .australia-finance-specialist h3,
+    .calculate-left h3,
+    .what-to-consider h3,
+    .what-our-client-say h3,
+    .five-simple-steps .to-getting-your-loan h3,
+    .whyChooseMain h2,
+    .left-heading h3 {
+        font-size: 35px;
+    }
+    .calculate:before {
+        background-size: 70%;
+        bottom: -160px;
+    }
+    .five-simple-steps:before {
+        background-size: 53%;
+    }
+    .pointers li {
+        width: 50%;
+        margin: 0;
+        height: 270px;
+    }
+    .pointers li:nth-child(n+4) {
+        margin-bottom: 0;
+    }
+    .pointers li:last-child {
+        margin-bottom: 50px;
+        height: auto;
+    }
+    .apply-now-button {
+        padding-left: 0;
+    }
+    .whyChooseMain:after {
+        background-size: 43%;
+    }
+    .left-heading {
+        width: 100%;
+        float: left;
+    }
+    .left-heading h3 {
+        text-align: center;
+    }
+    .right-logos {
+        width: 100%
+    }
+    .some-of-our-partners {
+        padding-left: 0;
+    }
+    .left-heading h3:after {
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        height: 1px;
+        width: 360px;
+        top: auto;
+        display: none;
+    }
+    .copyrightSec p {
+        width: 80%
+    }
+    .whyChooseMain {
+        padding: 50px 0;
+    }
+    .slider_box .slick-slide .img_slide .slider-content h5 {
+        font-size: 19px;
+    }
+    .slider_box .slick-slide.slick-current.slick-active.slick-center .img_slide h5 {
+        font-size: 19px;
+    }
+    .form {
+        top: 34px;
+    }
+    .form h3 {
+        margin-bottom: 30px;
+        margin-top: 10px;
+        font-size: 20px;
+    }
+
+    .leader_page_mrg{padding-top: 0;}
+    .leader_page_mrg .we-understant {
+        padding-top: 0;
+        padding: 0 20px;
+      }
+      
+
+    .leader_page_mrg .btn-more {
+        padding: 9px 15px !important;
+        font-size: 15px;
+      }
+
+      .leader_page_mrg .customer-need-img {
+        width: 100%;
+        float: left;
+        margin-top: 50px;
+      }
+
+
+}
+
+@media only screen and (max-width:1023px) {
+    /* .banner-section {
+        background-image: none;
+        height: auto;
+    } */
+    /* .banner-section-inner img {
+        width: 100%;
+        display: block;
+    } */
+    .form {
+        position: relative;
+        top: -40px;
+        width: 96%;
+        float: left;
+        background-color: #ffffff;
+        margin: 0 2%;
+        border: 1px solid #ececec;
+    }
+    .form {
+        position: relative;
+    }
+    .home-banner {
+        position: relative;
+    }
+    .form h3 {
+        color: #fff;
+    }
+    .punchline {
+        width: 100%;
+        text-align: center;
+    }
+    .block input,
+    .block select {
+        background-color: #ffffff;
+    }
+    .wrapper {
+        width: 98%
+    }
+    .punchline .text1 {
+        font-size: 38px;
+    }
+    .live-chat {
+        top: auto;
+        bottom: 40px;
+    }
+    .form h3 {
+        font-size: 24px;
+        color: #707070;
+        margin: 20px 0;
+    }
+    .block,
+    .block input,
+    .block select {
+        height: 42px;
+    }
+    .block select {
+        background: #ffffff url(../images/down-arrow-black.png) no-repeat 96% center;
+    }
+    .box-group li {
+        width: 49%
+    }
+    .calculate-left,
+    .select-loan {
+        width: 100%;
+        float: left;
+        text-align: center;
+    }
+    .calculate-left h3,
+    .calculate-left p {
+        text-align: center;
+    }
+    .cSlider--single.slick-initialized .slick-slide {
+        background-color: #ececec;
+    }
+    .cSlider__item.slick-current .slider-content-inner h5,
+    .cSlider__item.slick-current .slider-content-inner p {
+        text-align: center;
+    }
+    .cSlider__item.slick-current .slider-content-inner {
+        height: 350px;
+    }
+    .what-our-client-say .rating-box {
+        width: 98%;
+        margin: 0 1%;
+    }
+    .slide-group .client {
+        padding-left: 10px;
+        padding-right: 15px;
+    }
+    .slide-group {
+        margin-top: 30px;
+        width: 100%;
+    }
+    .five-simple-steps {
+        display: none;
+    }
+    .five-simple-steps-mob {
+        display: block;
+        width: 100%;
+        float: left;
+        margin: 50px 0 0 0;
+        background-color: #f6f6f6;
+        position: relative;
+        padding: 100px 30px 0 0;
+    }
+    .to-getting-your-loan-mob {
+        width: 100%;
+        float: left;
+    }
+    .to-getting-your-loan-mob h3 {
+        font-family: 'MuliBlack';
+        font-size: 24px;
+        color: #646e79;
+        text-align: left;
+        margin-bottom: 50px;
+        position: relative;
+        padding-left: 270px;
+    }
+    .to-getting-your-loan-mob h3 span {
+        color: #f8820c;
+        display: block;
+    }
+    .to-getting-your-loan-mob h3:before {
+        position: absolute;
+        content: '';
+        left: 0;
+        top: -50px;
+        background: url(../images/five-simple-step2.png) no-repeat left top;
+        width: 213px;
+        height: 248px;
+    }
+    .pointers-mob {
+        width: 100%;
+        float: left;
+        position: relative;
+        padding: 0 5%;
+        margin-top: 100px;
+    }
+    .pointers-mob .box-one {
+        float: left;
+        width: 100%;
+        height: auto;
+        margin-right: 1%;
+        margin-bottom: 80px;
+    }
+    .pointers-mob .box-one .top-pic {
+        width: 100%;
+        float: left;
+    }
+    .pointers-mob .box-one h6 {
+        font-family: 'MuliRegular';
+        font-size: 22px;
+        color: #646E79;
+        line-height: 1.5;
+    }
+    .pointers-mob .box-one p {
+        font-family: 'MuliRegular';
+        font-size: 18px;
+        color: #646E79;
+        line-height: 1.5;
+    }
+    .apply-now-button-mob {
+        width: 100%;
+        float: left;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    .apply-now-button-mob a {
+        background-color: #fb8e22;
+        color: #ffffff;
+        display: inline-block;
+        padding: 20px 80px;
+        border-radius: 30px;
+        font-size: 20px;
+    }
+    .five-simple-stepss .owl-nav {
+        width: 100%;
+        height: 15px;
+        margin: 0 auto;
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 10%;
+        text-align: center;
+    }
+    .five-simple-stepss .owl-nav button {
+        width: 60px;
+        height: 60px;
+    }
+    .five-simple-stepss .owl-nav span {
+        display: none;
+    }
+    .five-simple-stepss .owl-nav button.owl-prev {
+        float: left;
+        background: url('../images/prev2.png') no-repeat !important;
+        width: 10px !important;
+        background-position: center center !important;
+        display: block;
+        margin-left: -30px;
+    }
+    .five-simple-stepss .owl-nav button.owl-next {
+        float: right;
+        background: url('../images/next2.png') no-repeat !important;
+        width: 10px !important;
+        background-position: center center !important;
+        display: block;
+        margin-right: -30px;
+    }
+    .five-simple-stepss button.owl-prev.disabled {
+        float: left;
+        background: url('../images/prev3.png') no-repeat !important;
+        background-position: center center !important;
+        pointer-events: none;
+        display: block;
+    }
+    .five-simple-stepss button.owl-next.disabled {
+        float: right;
+        background: url('../images/next3.png') no-repeat !important;
+        background-position: center center !important;
+        pointer-events: none;
+        display: block;
+    }
+    .whyChooseMain {
+        padding: 50px 0 100px 0;
+    }
+    .whyChooseMain .boxx {
+        text-align: center;
+    }
+    .whyChooseMain .boxx img {
+        float: none
+    }
+    .footerTabs ul {
+        display: block;
+    }
+    .footerTabs li {
+        float: left;
+        width: 50%;
+        text-align: center;
+    }
+    .footerTabs li:first-child {
+        padding-left: 15px;
+    }
+    .footerTabs li a {
+        padding: 15px;
+    }
+    .footerLeft {
+        width: 100%
+    }
+    .footerLeft .footerLogo img {
+        margin-right: 162px
+    }
+    .footerLeft p {
+        text-align: center;
+        width: 100%;
+        padding: 18px;
+    }
+    .footerLinks {
+        width: 100%;
+        padding: 30px;
+        margin-top: 0;
+    }
+    .footerLinks ul li {
+        width: 50%;
+        margin-bottom: 20px;
+    }
+    .footerLinks ul li+li {
+        margin-top: 0;
+    }
+    .footerMap {
+        width: 100%
+    }
+    .copyrightSec {
+        text-align: center;
+    }
+    .copyrightSec p {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .socialLinks {
+        width: 100%;
+        float: left
+    }
+    .copyrightSec .socialLinks ul {
+        justify-content: center;
+    }
+    .slider_box .slick-next {
+        background-image: none;
+    }
+    .slider_box .slick-prev {
+        background-image: none;
+    }
+    .cSlider--single.slick-initialized .slick-slide {
+        margin: 0;
+    }
+    /* .header-top {
+        padding: 10px;
+        display: none;
+    } */
+    /* .mobileMenuMain { width: 100%; height: 100%; position: fixed; top: 0px; right: 0px; transform: translate(100%, 0px); transition: 0.5s;  }
+.mobileMenuMain.active { transform: translate(-100%, 0px); } */
+    .mobMenuOverlay {
+        position: fixed;
+        left: 0px;
+        width: 0;
+        height: 0;
+        top: 0px;
+        background: rgba(0, 0, 0, 0.7);
+        transition: 0.5s;
+        opacity: 0;
+    }
+    .mobMenuOverlay.active {
+        opacity: 1;
+        z-index: 10;
+        width: 100%;
+        height: 100%;
+    }
+    .mobileMenuRight {
+        display: block;
+        background: #fff;
+        width: 300px;
+        padding: 25px;
+        position: fixed;
+        height: 100%;
+        z-index: 10;
+        right: 0px;
+        transform: translate(100%, 0px);
+        transition: 0.5s;
+    }
+    .mobileMenuRight.active {
+        transform: translate(0, 0px);
+        transition: 0.5s;
+    }
+    .mobileMenuRight ul {
+        padding: 0px;
+        margin: 0px;
+        list-style: none;
+    }
+    .mobileMenuRight ul li a {
+        font-weight: 500;
+        color: #707070;
+        font-size: 1rem;
+        border-bottom: #E2E2E2 solid 1px;
+        display: inline-block;
+        width: 100%;
+        padding: 15px 0;
+        text-decoration: none;
+    }
+    .mobileMenuRight .closeIcon {
+        float: right;
+    }
+    .punchline {
+        top: 250px
+    }
+    /* ajay css comment*/
+    .consider .owl-item .item {
+        background-color: #f6f6f6;
+        padding-top: 0;
+        /* height: 300px; */
+    }
+    .consider .owl-item.center .item {
+        background-color: #fb8e22;
+        /* height: 300px; */
+    }
+    .consider .owl-item .item .slider-content h5,
+    .consider .owl-item.center .item .slider-content h5 {
+        font-size: 18px;
+        text-align: center;
+        /* padding: 20px 10px 10px 10px */
+    }
+    .consider .owl-item .item .slider-content p,
+    .consider .owl-item.center .item .slider-content p {
+        font-size: 14px;
+        text-align: center;
+    }
+    .consider {
+        margin: 30px 0;
+    }
+    .consider .owl-nav {
+        display: none;
+    }
+    .box-personal-loan .overlay,
+    .box-boat-loan .overlay,
+    .box-home-loan .overlay,
+    .box-caravan-loan .overlay,
+    .box-motor-loan .overlay,
+    .box-ski-loan .overlay,
+    .box-business-loan .overlay {
+        background-size: 100% 100%;
+    }
+    .sec-business {
+        padding: 40px 0;
+    }
+    .business-list {
+        grid-template-columns: repeat(1, 1fr);
+        margin-top: 30px;
+    }
+    .business-list-type li br {
+        display: none;
+    }
+    .business-list-type li {
+        font-size: 16px;
+        padding-left: 37px;
+    }
+    .business-list-type li:not(:last-child) {
+        padding-bottom: 15px;
+    }
+    .business-list-type li::before {
+        width: 21px;
+        height: 21px;
+    }
+    .business-list-type li::before {
+        top: 7px;
+    }
+    .business-list-col {
+        padding-bottom: 15px;
+    }
+    .sec-why {
+        padding: 50px 0;
+    }
+    .why-wrapper {
+        flex-direction: column;
+        padding-left: 1%;
+        padding-right: 1%;
+        align-items: flex-end;
+    }
+    .why-wrap {
+        max-width: 100%;
+        padding-right: 0;
+    }
+    .why-wrap-list:not(:last-child) {
+        padding-bottom: 30px;
+    }
+    .why-choose-img {
+        max-width: 300px;
+        margin-top: 5px;
+    }
+    .sec-business-finance {
+        padding: 50px 0;
+    }
+    .tabs-wrap {
+        flex-direction: column;
+    }
+    .tab-content {
+        padding: 0;
+    }
+    ul.tabs {
+        display: flex;
+        overflow-x: scroll;
+    }
+    ul.tabs li {
+        font-size: 16px;
+        padding: 10px 10px;
+        white-space: nowrap;
+    }
+    ul.tabs li.current {
+        font-size: 18px;
+    }
+    .tab-content-title {
+        font-size: 18px;
+        padding-bottom: 15px;
+        padding-top: 15px;
+    }
+    .sec-business-finance .sec-heading {
+        padding-bottom: 20px;
+    }
+    .sec-help {
+        padding: 50px 0;
+    }
+    .sec-help .sec-heading {
+        padding-bottom: 40px;
+    }
+    .help-row {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 30px;
+    }
+    .help-block-icon img {
+        max-width: 42px;
+    }
+    .help-block-icon {
+        margin-bottom: 10px;
+    }
+    .help-block-title {
+        font-size: 16px;
+        line-height: 30px;
+        margin-bottom: 5px;
+    }
+    .help-block p {
+        min-height: fit-content;
+    }
+    .sec-accordian {
+        padding: 50px 0;
+    }
+    .label {
+        font-size: 16px;
+        padding: 12px 60px 12px 0;
+        line-height: 24px;
+    }
+    .content {
+        font-size: 15px;
+        line-height: 25px;
+    }
+    .sec-accordian .sec-heading {
+        padding-bottom: 28px;
+    }
+    .sec-accordian-faq {
+        padding: 50px 20px;
+    }
+}
+
+@media only screen and (max-width: 992px) {
+    .home-banner-wrapper .home-banner {
+        position: initial;
+        top: 0%;
+        width: 100%;
+    }
+    .home-banner-wrapper .home-banner .punchline {
+        top: -58%;
+    }
+    .home-banner-wrapper .dextop-video {
+        display: none;
+    }
+    .home-banner-wrapper .mobile-video {
+        display: block;
+    }
+}
+
+@media only screen and (max-width: 992px) {
+    .we-take-section-about {
+        margin-top: 0;
+    }
+    .australia-finance-specialist h3,
+    .calculate-left h3,
+    .what-to-consider h3,
+    .what-our-client-say h3,
+    .five-simple-steps .to-getting-your-loan h3,
+    .whyChooseMain h2,
+    .left-heading h3 {
+        font-size: 25px;
+    }
+    .what-our-client-say-gap {
+        margin: 0;
+        padding: 50px 0;
+    }
+}
+
+@media only screen and (max-width:767px) {
+    .desktop_img {
+        display: none !important;
+    }
+    .mobile_img {
+        display: block !important;
+    }
+    .sec-business {
+        padding-top: 0;
+    }
+    .special-industry-calculator .sec-heading {
+        margin-bottom: 40px;
+        text-align: center;
+    }
+    .sec-about .why-choose-img {
+        position: static;
+        max-width: 100%;
+    }
+    .sec-accordian-faq .content {
+        padding-right: 0px !important;
+    }
+    .sec-accordian-faq .content p {
+        font-size: 14px;
+    }
+    .sec-accordian-faq .sec-heading {
+        margin-top: 0;
+    }
+    .we-understant {
+        padding-top: 45px !important;
+    }
+    .we-understant .customer-need-img {
+        padding-bottom: 0;
+    }
+    .scroll_button {
+        width: 100%;
+        float: left;
+        z-index: 9999;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+    }
+    .scroll_button a {
+        text-decoration: none;
+        background: #fff;
+        color: #ffffff;
+        font-size: 14px;
+        width: 100%;
+        float: left;
+        text-align: center;
+        padding: 18px 0;
+        box-shadow: 0 1px 6px rgb(0 0 0 / 25%), 1px 0 6px rgb(159 159 159 / 14%);
+        font-weight: 500;
+        background: #f8820c;
+    }
+    .btn_show {
+        display: block;
+    }
+    .socialLinks {
+        width: 100%;
+        float: left;
+        margin-bottom: 60px;
+    }
+    .home-banner-wrapper .hove-banner-video .home-mobile-icon {
+        display: block;
+    }
+    .sec-business {
+        padding: 0 25px;
+        padding-top: 70px;
+    }
+    .sec-heading {
+        padding-bottom: 35px;
+        text-align: left;
+    }
+    .sec-why {
+        padding: 50px 0px 50px 25px;
+    }
+    .sec-business-finance {
+        padding: 50px 25px;
+    }
+    .sec-heading {
+        padding-bottom: 20px;
+    }
+    .why-choose-img {
+        max-width: 100%;
+        margin-top: 40px;
+    }
+    ul.tabs {
+        max-width: 100%;
+    }
+    .tab-content {
+        padding: 0;
+        min-width: 100%;
+        max-width: 100%;
+    }
+    .sec-help .sec-heading {
+        padding-bottom: 40px;
+        text-align: center;
+    }
+    .sec-help {
+        padding: 50px 25px;
+    }
+    .sec-help .help-btn {
+        margin-top: 50px;
+    }
+    .five-simple-steps-mob {
+        margin-top: 0;
+    }
+    .apply-now-button-mob a {
+        padding: 12px 60px;
+        border-radius: 50px;
+        font-size: 18px;
+    }
+    .five-simple-steps-mob {
+        padding-bottom: 30px;
+    }
+    .sec-accordian {
+        padding: 50px 25px;
+    }
+    .left-heading {
+        width: 100%;
+        float: left;
+        margin-bottom: 15px;
+    }
+    .add_section_customer {
+        padding-top: 0;
+    }
+    .finance-group-about {
+        padding: 0;
+    }
+    .sec-money-step .help-btn .btn-more {
+        margin: 0;
+    }
+    .we-understant {
+        padding-left: 0;
+        padding: 0 10px;
+    }
+    .sec-money-step {
+        margin-top: 50px;
+        padding: 50px 10px;
+    }
+    .we-take-section-about {
+        margin-top: 50px;
+    }
+    .add_sec_cost {
+        padding: 0px 0px 50px 0px;
+    }
+    .form {
+        top: -92px;
+    }
+    .home-banner-wrapper .home-banner .punchline {
+        top: -74%;
+    }
+    .australia-finance-specialist h4 span {
+        display: block;
+    }
+    .calculate:before {
+        background: none;
+    }
+    .calculate .wrapper .calculate-left h3 span {
+        display: block;
+    }
+    .calculate {
+        padding: 50px 30px;
+    }
+    .calculate .wrapper .calculate-left p {
+        padding-bottom: 30px;
+        font-size: 16px;
+    }
+    .what-our-client-say .wrapper {
+        padding: 0px 15px;
+    }
+    .wc-slider .owl-dots .owl-dot {
+        width: 10px;
+        height: 10px;
+    }
+    .wc-slider .owl-dots .owl-dot.active {
+        width: 10px;
+        height: 10px;
+    }
+    .what-to-consider {
+        margin: 40px 0 13px 0px;
+    }
+    .what-to-consider h3 {
+        margin-bottom: 24px;
+    }
+    .slide-group .client .bold {
+        color: #646E79;
+    }
+    .help-row .help-block {
+        width: 44%;
+        float: left;
+        min-height: 232px;
+        margin: 0px 15px 0px 15px;
+        border: solid #f1f3f4 2px;
+        padding: 23px;
+        margin-bottom: 29px;
+    }
+    .sec-help .wrapper .help-row {
+        gap: 29px;
+        display: block;
+    }
+    .business_page_banner .form h3 {
+        color: #ffffff;
+    }
+
+    .leader_page_mrg{padding: 0; padding-bottom: 50px;}
+    .leader_page_mrg .we-understant {
+        padding-top: 0px !important;
+      }
+
+      
+
+}
+
+@media only screen and (max-width:649px) {
+    .calculate .wrapper {
+        width: 100%;
+        padding: 0px 15px;
+    }
+    .live-chat {
+        display: none;
+    }
+    .live-chat.live_show {
+        display: block;
+    }
+    .live-chat {
+        top: auto;
+        bottom: 80px;
+    }
+    .help-row .help-block {
+        width: 100%;
+        min-height: inherit;
+    }
+    .help-row .help-block {
+        margin: 0px 0px 20px 0px;
+    }
+    .five-simple-steps-mob {
+        margin: 0px 0 0 0;
+    }
+    .sec-help {
+        padding: 0px 15px 36px 15px;
+    }
+    .sec-business-finance {
+        padding: 0px 15px 30px 15px;
+    }
+}
+
+
+/* ajay css comment*/
+
+@media only screen and (max-width:500px) {
+    .box-group li {
+        width: 100%
+    }
+    .footerTxt {
+        padding: 10px;
+    }
+    .five-simple-steps-mob {
+        padding: 100px 0 0 0;
+    }
+    .punchline .text1 {
+        font-size: 25px
+    }
+    .punchline .text2 {
+        font-size: 20px
+    }
+    .punchline {
+        top: 140px
+    }
+    .form h3 {
+        margin: 0 0 20px 0;
+    }
+    .punchline .text1 {
+        line-height: 1.7;
+    }
+    .australia-finance-specialist h4 {
+        margin-top: 0;
+    }
+    .box-group {
+        margin-top: 20px;
+        padding: 15px;
+    }
+    .australia-finance-specialist {
+        margin: 0;
+    }
+    .lets-get-started {
+        margin-bottom: 30px;
+    }
+    .calculate {
+        padding: 20px 10px;
+    }
+    .calculate-left p {
+        font-size: 16px;
+    }
+    .select-loan {
+        margin-top: 20px;
+    }
+    .what-to-consider h3 {
+        margin-bottom: 0;
+    }
+    .australia-finance-specialist h3,
+    .calculate-left h3,
+    .what-to-consider h3,
+    .what-our-client-say h3,
+    .five-simple-steps .to-getting-your-loan h3,
+    .whyChooseMain h2,
+    .left-heading h3 {
+        font-size: 22px
+    }
+    .what-our-client-say {
+        margin: 0;
+    }
+    .rating-box-content,
+    .rating-box-content-inner {
+        height: 250px;
+    }
+    .rating-box-content,
+    .rating-box-content-inner {
+        height: inherit;
+    }
+    .rating-box {
+        height: 200px;
+    }
+    .live-chat {
+        display: none;
+        bottom: 20px;
+    }
+    .lets-get-started {
+        margin-top: 30px;
+    }
+    .slider_box {
+        padding: 10px 0;
+    }
+    .slick-dots {
+        bottom: -30px;
+    }
+    .what-our-client-say h3 {
+        margin-bottom: 40px;
+    }
+    .client-says2 .owl-dots {
+        bottom: -40px
+    }
+    .pointers-mob .box-one h6 {
+        font-size: 20px;
+    }
+    .pointers-mob .box-one p {
+        font-size: 16px;
+    }
+    .slider_box .slick-next {
+        right: 0
+    }
+    .slider_box .slick-prev {
+        left: 0
+    }
+    .to-getting-your-loan-mob h3:before {
+        top: -37px;
+        left: -5px;
+    }
+    .to-getting-your-loan-mob h3 {
+        padding-left: 234px;
+    }
+    .five-simple-steps-mob {
+        padding: 25px 0 40px 0;
+    }
+    .pointers-mob {
+        margin-top: 100px;
+    }
+    .apply-now-button-mob {
+        margin-bottom: 0;
+    }
+    .five-simple-stepss .owl-nav button.owl-prev {
+        margin-left: -15px;
+    }
+    .five-simple-stepss .owl-nav button.owl-next {
+        margin-right: 0;
+    }
+    .pointers-mob .box-one {
+        margin-bottom: 25px;
+    }
+    .whyChooseMain h2 {
+        margin-bottom: 25px;
+    }
+    .whyChooseMain {
+        padding: 45px 0 80px 0
+    }
+    .whyChooseMain .boxx p {
+        padding: 0 30px;
+    }
+    .wc-slider .owl-dots {
+        bottom: -30px;
+    }
+    .some-of-our-partners {
+        margin: 40px 0;
+    }
+    .right-logos {
+        margin-top: 30px;
+    }
+    .footerTabs li a {
+        padding: 5px;
+        font-size: 16px;
+    }
+    .footerTabs li:first-child a {
+        padding: 5px 5px 5px 5px;
+    }
+    .footerTabs li:first-child {
+        padding-left: 0;
+    }
+    .footerTabs {
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+    .footerLeft {
+        padding: 10px 10px;
+    }
+    .footerLeft .footerLogo img:last-child {
+        position: relative;
+    }
+    .footerLeft p {
+        margin-top: 10px;
+    }
+    .footerLinks ul li:before {
+        top: 7px
+    }
+    .footerLinks ul li {
+        margin-bottom: 3px;
+    }
+    .footerLeft p {
+        border-bottom: #e3e4e5 solid 1px;
+    }
+    .footerLinks {
+        padding: 10px 30px 0 30px;
+    }
+    .footerLinks ul li {
+        width: 100%
+    }
+    .footerLeft .footerLogo img {
+        margin-right: 107px;
+    }
+    .what-to-consider {
+        margin: 25px 0 50px 0;
+    }
+    .slider {
+        margin: 0 1%;
+        width: 98%;
+    }
+    .cSlider--single.slick-initialized .slick-slide.slick-current {
+        padding: 20px;
+        height: auto;
+    }
+    .what-our-client-say {
+        padding: 5px;
+    }
+    .slide-group .client {
+        height: auto;
+    }
+    .box-group li .box,
+    .box-group li .box .box-content,
+    .box-group li .box .content-inner,
+    .box-group li .overlay .inner-content {
+        height: 226px;
+        margin-bottom: 10px;
+    }
+    .lets-get-started a {
+        padding: 10px 25px;
+        font-size: 16px;
+    }
+    .apply-now-button-mob a {
+        padding: 10px 57px;
+        font-size: 16px;
+    }
+    .whyChooseMain .boxx h3 {
+        margin-top: 30px;
+        font-size: 18px !important;
+    }
+    .whyChooseMain .boxx p {
+        margin-bottom: 10px;
+    }
+    .pointers-mob {
+        padding: 0 10%;
+    }
+    .five-simple-stepss .owl-nav button.owl-prev {
+        margin-left: -30px;
+    }
+    .five-simple-stepss .owl-nav button.owl-next {
+        margin-right: -30px;
+    }
+    .punchline .text1 br {
+        display: block;
+    }
+    .punchline .text1 {
+        font-size: 27px;
+        line-height: 1.5;
+    }
+    .punchline .text2 {
+        font-size: 20px;
+        margin-top: 10px;
+    }
+    .australia-finance-specialist h4 {
+        font-size: 14px;
+    }
+    .box-group li .box .content-inner .text-box .name {
+        font-size: 18px;
+        margin-bottom: 5px;
+    }
+    .box-group li .box .content-inner .text-box .description {
+        font-size: 14px;
+    }
+    .right-section .call span img {
+        width: 29px
+    }
+    .header-top-mob {
+        padding: 15px
+    }
+    .right-section .call span:first-child {
+        top: 4px;
+        margin-right: 10px;
+    }
+    .right-section .call span:first-child img {
+        width: 26px
+    }
+    .right-section .call span:last-child img {
+        width: 38px;
+        margin-top: -10px;
+    }
+    .box-group li .box .content-inner .icon-box {
+        margin-bottom: 15px;
+    }
+    .box-group li .box .content-inner .text-box .name {
+        margin-bottom: 10px;
+    }
+    .calculate-left p {
+        margin-top: 10px;
+    }
+    .slick-dots li {
+        width: 10px !important;
+        height: 10px !important;
+        margin: 0 10px;
+    }
+    .client-says2 .owl-dots .owl-dot.active {
+        width: 10px;
+        height: 10px;
+    }
+    .client-says2 .owl-dots .owl-dot {
+        width: 10px;
+        height: 10px;
+        margin: 0 10px;
+    }
+    .five-simple-steps-mob {
+        background-color: #ffffff;
+    }
+    .footerLinks {
+        padding: 5px 10px;
+    }
+    .footerLinks ul {
+        padding: 10px;
+    }
+    .footerLinks ul li {
+        width: 50%;
+        margin-bottom: 10px;
+    }
+    .footerLinks ul li:before {
+        top: 2px
+    }
+    .footerLinks ul li a {
+        font-size: 12px;
+    }
+    .footerMap {
+        margin-top: 10px;
+    }
+    .rating-text {
+        font-size: 20px;
+    }
+    .rating-text {
+        top: -15px;
+        width: 110px;
+    }
+    .footerLeft .footerLogo img {
+        width: 70px
+    }
+    .footerLeft .footerLogo img:last-child {
+        width: 50px;
+        top: 5px
+    }
+    .footerLeft .footerLogo img {
+        top: 16px
+    }
+    .to-getting-your-loan-mob {
+        padding-top: 100px;
+    }
+    .pointers-mob .box-one {
+        padding-top: 80px;
+    }
+    .apply {
+        left: 0;
+        top: 0;
+        width: 46px;
+        height: 46px;
+    }
+    .documents {
+        left: 0;
+        top: 0;
+        width: 46px;
+        height: 46px;
+    }
+    .approved {
+        left: 0;
+        top: 0;
+        width: 46px;
+        height: 46px;
+    }
+    .contract {
+        left: 0;
+        top: 0;
+        width: 46px;
+        height: 46px;
+    }
+    .settle {
+        left: 0;
+        top: 0;
+        width: 46px;
+        height: 46px;
+    }
+    .five-simple-stepss .owl-nav {
+        top: 45%
+    }
+    .whyChooseMain .boxx {
+        margin: 20px 0;
+    }
+    header.fixed .header-sticky {
+        height: auto;
+    }
+    .sec-heading {
+        font-size: 22px;
+        padding-bottom: 40px;
+    }
+    .five-simple-steps-mob .to-getting-your-loan-mob {
+        padding-top: 17px;
+    }
+
+    
+    .leader_page_mrg .customer-need{margin-top: 30px;}
+
+    .moula-story-wrapper .moula-story-right .moula-story-list a {
+        margin-top: 25px;
+      }
+
+      .leader_page_mrg .customer-need-img {
+        margin-top: 30px;
+      }
+
+      .succes_leader{padding-top: 20px;}
+
+      .succes_leader .sec-heading {
+        padding-bottom: 10px;
+      }
+
+      .leader_page_mrg .btn-more {
+        margin: 15px 0;
+      }
+
+}
+
+@media only screen and (max-width:479px) {
+    .punchline {
+        top: 120px;
+    }
+    .to-getting-your-loan-mob {
+        padding-top: 0px;
+    }
+    .what-our-client-say {
+        margin-bottom: 60px;
+    }
+    .sec-accordian .label {
+        font-size: 13px;
+        line-height: 18px;
+    }
+    .sec-heading {
+        font-size: 18px;
+    }
+    .to-getting-your-loan-mob h3:before {
+        top: 0;
+        left: 0;
+        position: inherit;
+        width: 100%;
+        float: left;
+        max-width: inherit;
+        text-align: center;
+        margin-bottom: 22px;
+    }
+    .five-simple-steps-mob {
+        padding: 25px 20px 40px 20px;
+    }
+    .to-getting-your-loan-mob h3 {
+        padding-left: 0;
+    }
+    .pointers-mob {
+        margin-top: 0;
+    }
+    .australia-finance-specialist h4 {
+        font-size: 15px;
+        margin-top: 10px;
+    }
+    .box-group li {
+        width: 100%;
+    }
+    .lets-get-started {
+        margin-top: 15px;
+        margin-bottom: 50px;
+    }
+    .banner-section-inner .block {
+        margin-bottom: 13px;
+    }
+    .submitclass input {
+        height: 50px;
+    }
+    .australia-finance-specialist h3 {
+        padding: 0 25px;
+    }
+    .australia-finance-specialist h4 {
+        padding: 0 25px;
+    }
+    .live-chat {
+        bottom: 80px;
+    }
+    .calculate-left h3 {
+        font-size: 18px;
+    }
+    .calculate-left p {
+        font-size: 14px;
+        margin-bottom: 20px;
+        margin-top: 12px;
+    }
+    .what-to-consider {
+        margin: 40px 0 50px 0;
+    }
+    .what-our-client-say h3 {
+        margin-bottom: 60px !important;
+    }
+    .pointers-mob .box-one h6 {
+        font-size: 15px;
+        margin-bottom: 7px;
+    }
+    .pointers-mob .box-one p {
+        font-size: 13px;
+    }
+    .pointers-mob .box-one .documents {
+        width: 35px;
+        height: 35px;
+    }
+    .pointers-mob .box-one .contract {
+        width: 35px;
+        height: 35px;
+    }
+    .pointers-mob .box-one .settle {
+        width: 35px;
+        height: 35px;
+    }
+    .pointers-mob .box-one .approved {
+        width: 35px;
+        height: 35px;
+    }
+    .pointers-mob .box-one {
+        padding-top: 60px;
+    }
+    .whyChooseMain .boxx .button a {
+        font-size: 10px;
+        border-radius: 50px;
+        margin-top: 5px;
+        padding: 7px 40px 7px 25px;
+    }
+    .whyChooseMain .boxx .button a span {
+        width: 12px;
+        height: 9px;
+        right: 17px;
+        top: 9px;
+        background-size: contain;
+    }
+    .wc-slider .owl-dots .owl-dot {
+        width: 7px;
+        height: 7px;
+        margin-right: 9px;
+    }
+    .wc-slider .owl-dots .owl-dot.active {
+        width: 7px;
+        height: 7px;
+    }
+    .copyrightSec .socialLinks ul li {
+        margin-left: 10px;
+        width: 25px;
+    }
+    .sec-calculator {
+        padding: 50px 0px 0px 25px;
+    }
+    .banner_cntent_inner h1 {
+        font-size: 25px;
+        line-height: 31px;
+    }
+    .sec-why {
+        padding: 10px 0px 50px 20px;
+    }
+    .form h3 {
+        margin: 20px 0 42px 0;
+    }
+    .finance-group-about {
+        padding: 0;
+    }
+    .we-understant {
+        padding-left: 0;
+        padding: 0 10px;
+    }
+    .about_us_page_banner .banner_cntent_inner h1 {
+        font-size: 24px;
+        line-height: 32px;
+    }
+    .about_us_page_banner .banner_cntent_inner a {
+        padding: 8px 32px;
+        margin-top: 30px;
+        font-size: 20px;
+    }
+    .add_sec_cost {
+        padding: 0px 0px 50px 0px;
+    }
+    .add_sec_cost .we-understant {
+        padding: 0 15px;
+    }
+    .add_sec_cost .we-understant .customer-need-img {
+        width: 96%;
+        margin-left: 0;
+    }
+    .add_commercial_loans {
+        padding: 10px 0px 50px 0px;
+    }
+    .add_commercial_loans .we-understant {
+        padding: 0 15px;
+    }
+    .finance-group-about .why-wrap .sec-heading {
+        padding-bottom: 22px;
+        margin-top: 0px;
+        padding-top: 0px;
+    }
+    .sec-help .sec-heading {
+        padding-bottom: 21px;
+        font-size: 29px;
+        font-weight: 600;
+    }
+
+    .add_mrg_top {
+        margin-top: 50px !important;
+    }
+
+    .leader_page_mrg{padding: 0; padding-bottom: 50px;}
+
+}
+
+@media only screen and (max-width:375px) {
+    .punchline {
+        top: 120px
+    }
+}
+
+@media only screen and (max-width:359px) {
+    .footerLeft .footerLogo img {
+        margin-right: 50px;
+    }
+    .punchline .text1 {
+        font-size: 16px;
+    }
+    .punchline .text2 {
+        font-size: 13px;
+    }
+}
+
+@media only screen and (max-width:374px) {
+    .mobile-banner-box {
+        display: inline-block;
+        width: 18%;
+    }
+    .home-banner-wrapper .hove-banner-video .home-mobile-icon .wrapper .mobile-banner-box p {
+        font-size: 12px;
+        color: #fff;
+        line-height: 16px;
+        font-weight: 500;
+    }
+    .mobile-banner-box .mobile-banner-icon {
+        margin-bottom: 9px;
+    }
+}
